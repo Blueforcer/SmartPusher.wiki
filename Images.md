@@ -1,0 +1,1 @@
+You can render your own image on the SmartPusher OLED
