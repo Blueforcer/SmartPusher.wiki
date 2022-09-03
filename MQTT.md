@@ -27,5 +27,5 @@ The Message will scroll vertically if it not fit
 Like Send Text youre also able to render a image on the OLED display to show a response from your Smarthome  
 `[prefix]/image`  
   
-a small tutorial on how to get your own image on SmartPusher follow this Wiki:
+a small tutorial on how to get your own image on SmartPusher follow [this wiki](https://github.com/Blueforcer/SmartPusher/wiki/Images)
 
