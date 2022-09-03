@@ -1,6 +1,6 @@
 Welcome to the SmartPusher wiki!
 ##### Inhalt  
-[Headers](#image)  
+[Headers](#images)  
 [Emphasis](#emphasis)  
 
 <a name="headers"/>
