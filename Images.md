@@ -11,7 +11,7 @@ e.g.
   
 open a **webbrowser**
 [SmartPusher-IP]/files
-and upload your **.bin** file
+and upload your **.bin** file to the SmartPusher flash memory
 
 Without a reboot you can show the image by publish to the [image topic](https://github.com/Blueforcer/SmartPusher/wiki/MQTT#send-image)  
 `[prefix]/image`  
