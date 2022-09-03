@@ -18,4 +18,4 @@ Payload
 name of the bin file (e.g. test.bin)
 
 
-You will find some community images as ready2use bin files at the official discord server.
+You will find some community images as ready2use bin files at the [official discord server](https://discord.gg/AbGVY4cG9e).
