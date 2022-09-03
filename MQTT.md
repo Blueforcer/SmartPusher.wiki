@@ -15,3 +15,16 @@ as payload send a number from 0 to 2
 * 0 = Off
 * 1 = On
 * 2 = Breathe
+
+## Send Text
+Your able to send a text to the OLED display to show a response from your Smarthome
+* [prefix]/message
+
+The Message will scroll vertically if it not fit
+
+## Send Image
+Like Send Text youre also able to render a image on the OLED display to show a response from your Smarthome
+* [prefix]/image
+
+a small tutorial on how to get your own image on SmartPusher follow this Wiki:
+
