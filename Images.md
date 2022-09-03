@@ -16,3 +16,6 @@ Without a reboot you can show the image by publish to the [image topic](https://
 `[prefix]/image`  
 Payload
 name of the bin file (e.g. test.bin)
+
+
+You will find some community images as ready2use bin files at the official discord server.
