@@ -18,7 +18,7 @@ as payload send a number from 0 to 2
 **2 = Breathe**  
   
 ## Send Text
-Your able to send a text to the OLED display to show a response from your Smarthome  
+Youre able to send a text to the OLED display to show a response from your Smarthome  
 `[prefix]/message`  
   
 The Message will scroll vertically if it not fit
