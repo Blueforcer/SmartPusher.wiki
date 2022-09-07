@@ -24,8 +24,8 @@ Due to the push mode, the buttons only react to down & up.
 
 ### LED Mode  
 Here you can choose the LED behaviour  
-**Off **- permanent OFF  
-**On **- permanent ON  
-**Fade **- all LEDs will fade  
-**Extern **- controll the LEDs by your own via MQTT  
-**OnPush **- The LEDs will light up with animation when you press it
+**Off** - permanent OFF  
+**On** - permanent ON  
+**Fade** - all LEDs will fade  
+**Extern** - controll the LEDs by your own via MQTT  
+**OnPush** - The LEDs will light up with animation when you press it
