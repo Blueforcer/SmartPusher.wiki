@@ -22,13 +22,13 @@ You can set the brightness of your smartpusher. This will control the OLED and b
 `[prefix]/brightness`    
 send a payload with a number from 0-255. 0 will turn off the oled and button leds.  
   
-## Send Text
+## Render Text
 Youre able to send a text to the OLED display to show a response from your Smarthome  
 `[prefix]/message`  
   
 The Message will scroll vertically if it not fit
 
-## Send Image
+## Render Image
 You can render your own image on the SmartPusher OLED
 
 create a 128x64 image in your favorite photo editor like Photoshop, GIMP, Paint etc.
