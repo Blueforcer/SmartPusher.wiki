@@ -21,14 +21,14 @@ If you set the LED Mode to extern youre able to control the LED state of each bu
 You can set the brightness of your smartpusher. This will control the OLED and button leds.  
 **Topic**  
 `[prefix]/brightness`    
-**Payload** 
+**Payload**  
 Number from 0-255. 0 will turn off the oled and button leds.  
   
 ## Render Text
 Youre able to send a text to the OLED display to show a response from your Smarthome  
 **Topic**  
 `[prefix]/message`  
-**Payload**  
+**Payload**   
 The text you want to render  
   
 The Message will scroll vertically if it not fit
