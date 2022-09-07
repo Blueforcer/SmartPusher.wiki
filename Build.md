@@ -10,8 +10,9 @@ if you want to build it your own way you can use the [schematic](https://github.
 [8x 16mm metalbuttons (3-6V, Momentary-self-reset)](https://de.aliexpress.com/item/32956631402.html)  
 **OLED:**  
 [ 4-pin; I²C; 128*64; 0,96"; single-color ](https://de.aliexpress.com/item/32643950109.html)    
+**Case:**   
 2 pieces of M3x4 for the OLED clamp (see below)  
-4 pieces of M3x10 for the housing  
+4 pieces of M3x10 for the Case
   
   
 ### Cable-lengths  
