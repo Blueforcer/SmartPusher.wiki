@@ -7,9 +7,10 @@ When you power on the SmartPusher the first time it will enter the AP Mode
 ![photo_5244473751150642612_y](https://user-images.githubusercontent.com/31169771/188904895-f0f1049b-a05d-4286-b16e-254edec302ac.jpg)
 
 Connect your Smartphone or any other wifi device with the Accesspoint "SmartPusher".
-open a browser and navigate to **192.168.4.1**.
-Here you need to set up your network and MQTT Broker
-![image](https://user-images.githubusercontent.com/31169771/188905478-d5b7eb74-e475-42dc-8472-ba1ac72f8b7e.png)
+open a browser and navigate to **192.168.4.1**.  
 
-Setup timezone
+Here you need to set up your Network and MQTT Broker  
+![image](https://user-images.githubusercontent.com/31169771/188905478-d5b7eb74-e475-42dc-8472-ba1ac72f8b7e.png)
+  
+Setup timezone  
 https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv
