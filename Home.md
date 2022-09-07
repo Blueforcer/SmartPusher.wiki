@@ -6,5 +6,4 @@ Welcome to the SmartPusher wiki!
   
 * [Build](https://github.com/Blueforcer/SmartPusher/wiki/build)  
 * [Operation](https://github.com/Blueforcer/SmartPusher/wiki/operation)  
-* [Images](https://github.com/Blueforcer/SmartPusher/wiki/images)  
 * [MQTT](https://github.com/Blueforcer/SmartPusher/wiki/MQTT)  
