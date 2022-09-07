@@ -31,13 +31,20 @@ NO  - white
 V+  - red  
 GND - black  
 
-You need to start with the OLED display
+### You need to start with the OLED display
 ![3](https://user-images.githubusercontent.com/31169771/188869344-5c33becd-4fac-479e-8f13-8fe41be35aed.jpeg)
   
  You can use the OLED clamp to screw the display into the housing, You can also use hotglue if you do not have suitable screws.
   
 ****(Sectional view)****
 ![image](https://user-images.githubusercontent.com/31169771/188869884-f417b532-7231-4ad5-99ef-448798200487.png)
+
+### Install pushbuttons
+
+![1](https://user-images.githubusercontent.com/31169771/188870416-129c3351-3632-4db3-ad17-b95386753d85.jpeg)
+
+Insert the first buttonand tighten the locknut by hand.
+Then you insert the second button, from here you have to put on the locknut and turn the button instead of the nut, otherwise there is not enough space for finger and locknut. Continue in this way with all further buttons.
 
 
 
