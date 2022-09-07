@@ -14,3 +14,9 @@ Here you need to set up your Network and MQTT Broker
   
 Setup timezone  
 https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv
+  
+Click Save and then reboot.  
+
+
+SmartPusher responds by default to click, double click and long click.
+Due to the push mode, the buttons only react to down & up.
