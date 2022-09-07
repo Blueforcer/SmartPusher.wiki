@@ -7,15 +7,15 @@ Print the case in your favorite Color
 https://www.printables.com/model/258040-smartpusher
 
 ### Cable-lengths
-* OLED          8cm
-* Button 1	11cm
-* Button 2	13cm
-* Button 3	15cm
-* Button 4	17cm
-* Button 5	19cm
-* Button 6	21cm
-* Button 7	23cm
-* Button 8	25cm
+* OLED      -   8cm
+* Button 1  -   11cm
+* Button 2  -   13cm
+* Button 3  -   15cm
+* Button 4  -   17cm
+* Button 5  -   19cm
+* Button 6  -   21cm
+* Button 7  -   23cm
+* Button 8  -   25cm
 
 ### Pin assignments:
 
