@@ -12,11 +12,12 @@ open a browser and navigate to **192.168.4.1**.
 Here you need to set up your Network and MQTT Broker  
 ![image](https://user-images.githubusercontent.com/31169771/188907833-27748d5b-2505-4e76-b282-cfa17370b6a6.png)
 
+Click Save and then reboot.  
 
 ### Timezone  
 https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv
   
-Click Save and then reboot.  
+
 
 ### Pushmode
 SmartPusher responds by default to click, double click and long click.
