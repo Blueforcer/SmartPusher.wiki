@@ -5,7 +5,7 @@ if you want to build it your own way you can use the [schematic](https://github.
 [Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite color.
 
 Required parts next to the SmartPusher PCB:  
-(Since the links are always change, please search for this items. You can also get them on Amazon, Ebay etc)
+(Since the links are always change, please search for this items. You can also get them on Amazon, Ebay etc)  
 **Buttons:**  
 - [8x 16mm metalbuttons (3-6V, Momentary-self-reset)](https://de.aliexpress.com/item/32956631402.html)  
   
