@@ -48,6 +48,7 @@ Then you insert the second button, from here you have to put on the locknut and 
 
 The cables can now be connected to the PCB and inserted into the housing.
 Now solder the cables to the corresponding buttons one after the other. Please check the pin assignment of your buttons carefully! Not all buttons are the same! If you are not sure, test Smartpusher with one button first.
+![WhatsApp Image 2022-09-06 at 14 52 08](https://user-images.githubusercontent.com/31169771/188871923-820d9217-053e-4db6-b22e-2a215b1f0b2d.jpeg)
 
 ![2](https://user-images.githubusercontent.com/31169771/188871547-9fa611dd-75bc-45df-a274-7a5568b48b7a.jpeg)
 
