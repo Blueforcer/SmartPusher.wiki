@@ -12,7 +12,7 @@ while [prefix] is "SmartPusher" by default and [x] represents the number of the 
 If you set the LED Mode to extern youre able to control the LED state of each button by yourself.
 **Topic**  
 `[prefix]/button[x]/state`  
-**Payload** 
+**Payload**  
 **0 = Off**  
 **1 = On**  
 **2 = Breathe**  
