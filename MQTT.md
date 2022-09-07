@@ -13,9 +13,9 @@ If you set the LED Mode to extern youre able to control the LED state of each bu
 **Topic**  
 `[prefix]/button[x]/state`  
 **Payload**  
-**0 = Off**  
-**1 = On**  
-**2 = Breathe**  
+**0** = Off  
+**1** = On  
+**2** = Fade
 
 ## Brightness  
 You can set the brightness of your smartpusher. This will control the OLED and button leds.  
