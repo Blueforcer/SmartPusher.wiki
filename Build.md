@@ -53,5 +53,8 @@ Now solder the cables to the corresponding buttons one after the other. Please c
 ![2](https://user-images.githubusercontent.com/31169771/188871547-9fa611dd-75bc-45df-a274-7a5568b48b7a.jpeg)
 
 
+If everthing is connected, screw the back part to the housing
+**Congratulations, your smartpusher is ready!**
+
 
 
