@@ -5,9 +5,9 @@ if you want to build it your own way you can use the [schematic](https://github.
 [Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite color.
 
 
-**Buttons: **
+**Buttons:**  
 - [8x 16mm metalbuttons (3-6V, Momentary-self-reset)](https://de.aliexpress.com/item/32956631402.html)
-**OLED:  **
+**OLED:**  
 -[ 4-pin I²C 128*64 0,96" OLED ](https://de.aliexpress.com/item/32643950109.html)  
 (Since the links are always change, please search for this items. You can also get them on Amazon, Ebay etc)
   
