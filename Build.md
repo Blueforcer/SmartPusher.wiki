@@ -41,11 +41,15 @@ GND - black
 
 ### Install pushbuttons
 
-![1](https://user-images.githubusercontent.com/31169771/188870416-129c3351-3632-4db3-ad17-b95386753d85.jpeg)
-
-Insert the first buttonand tighten the locknut by hand.
+Insert the first button and tighten the locknut by hand.
 Then you insert the second button, from here you have to put on the locknut and turn the button instead of the nut, otherwise there is not enough space for finger and locknut. Continue in this way with all further buttons.
 
+![1](https://user-images.githubusercontent.com/31169771/188870416-129c3351-3632-4db3-ad17-b95386753d85.jpeg)
+
+The cables can now be connected to the PCB and inserted into the housing.
+Now solder the cables to the corresponding buttons one after the other. Please check the pin assignment of your buttons carefully! Not all buttons are the same! If you are not sure, test Smartpusher with one button first.
+
+![2](https://user-images.githubusercontent.com/31169771/188871547-9fa611dd-75bc-45df-a274-7a5568b48b7a.jpeg)
 
 
 
