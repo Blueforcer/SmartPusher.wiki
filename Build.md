@@ -45,7 +45,7 @@ Then you insert the next button, from here you have to put on the locknut and tu
 
 ![1](https://user-images.githubusercontent.com/31169771/188870416-129c3351-3632-4db3-ad17-b95386753d85.jpeg)
   
-After that you can install the display (Solder the cables fist to the display). Use the clamp to screw the display into the housing, You can also use hotglue if you do not have suitable screws.
+After that you can install the display (Solder the cables fist to the display). Use the clamp to screw the display into the housing with 2x M3x4, You can also use hotglue if you do not have suitable screws. Depending on the display manufacturer, this process requires a little dexterity to align the display straight.   
   
 ****(Sectional view)****
 ![image](https://user-images.githubusercontent.com/31169771/188869884-f417b532-7231-4ad5-99ef-448798200487.png)
