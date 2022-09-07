@@ -19,16 +19,16 @@ https://www.printables.com/model/258040-smartpusher
 
 ### Pin assignments:
 
-OLED:  
+**OLED**:  
 SCL - black  
 SDA - red  
 VCC - white  
 GND - yellow	  
 
-Buttons:  
+**Buttons**:  
 COM - yellow  
-NO - white  
-V+ - red  
+NO  - white  
+V+  - red  
 GND - black  
 
 ![WhatsApp Image 2022-09-06 at 14 52 09](https://user-images.githubusercontent.com/31169771/188867597-54375788-d228-436f-80ad-02d4e799fcaa.jpeg)
