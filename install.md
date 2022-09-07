@@ -1,0 +1,1 @@
+If you bought the official PCB its already flashed with the latest firmware
