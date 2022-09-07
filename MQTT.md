@@ -10,21 +10,26 @@ while [prefix] is "SmartPusher" by default and [x] represents the number of the 
 
 ## Control LEDs
 If you set the LED Mode to extern youre able to control the LED state of each button by yourself.
+**Topic**  
 `[prefix]/button[x]/state`  
-  
-as payload send a number from 0 to 2  
+**Payload** 
 **0 = Off**  
 **1 = On**  
 **2 = Breathe**  
 
 ## Brightness  
 You can set the brightness of your smartpusher. This will control the OLED and button leds.  
+**Topic**  
 `[prefix]/brightness`    
-send a payload with a number from 0-255. 0 will turn off the oled and button leds.  
+**Payload** 
+Number from 0-255. 0 will turn off the oled and button leds.  
   
 ## Render Text
 Youre able to send a text to the OLED display to show a response from your Smarthome  
+**Topic**  
 `[prefix]/message`  
+**Payload**  
+The text you want to render  
   
 The Message will scroll vertically if it not fit
 
@@ -44,7 +49,8 @@ open a webbrowser  and navigate to **[SmartPusher-IP]/files**
 Then upload your **.bin** file to the SmartPusher flash memory
 
 Without a reboot you can show the image by publish to the image topic.    
+**Topic**  
 `[prefix]/image`  
-Payload
+**Payload**  
 name of the bin file without extension (e.g. test)
 
