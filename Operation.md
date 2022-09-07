@@ -10,7 +10,8 @@ Connect your Smartphone or any other wifi device with the Accesspoint "SmartPush
 open a browser and navigate to **192.168.4.1**.  
 
 Here you need to set up your Network and MQTT Broker  
-![image](https://user-images.githubusercontent.com/31169771/188905478-d5b7eb74-e475-42dc-8472-ba1ac72f8b7e.png)
+![image](https://user-images.githubusercontent.com/31169771/188907833-27748d5b-2505-4e76-b282-cfa17370b6a6.png)
+
 
 ### Timezone  
 https://github.com/nayarsystems/posix_tz_db/blob/master/zones.csv
@@ -20,3 +21,11 @@ Click Save and then reboot.
 ### Pushmode
 SmartPusher responds by default to click, double click and long click.
 Due to the push mode, the buttons only react to down & up.
+
+### LED Mode
+Here you can choose the LED behaviour
+Off - permanent OFF
+On - permanent ON
+Fade - all LEDs will fade
+Extern - controll the LEDs by your own via MQTT
+OnPush - The LEDs will light up with animation when you press it
