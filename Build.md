@@ -34,11 +34,11 @@ GND - black
 You need to start with the OLED display
 ![3](https://user-images.githubusercontent.com/31169771/188869344-5c33becd-4fac-479e-8f13-8fe41be35aed.jpeg)
   
- You can use the OLED clamp to screw the display into the housing
+ You can use the OLED clamp to screw the display into the housing, You can also use hotglue if you do not have suitable screws.
   
 ****(Sectional view)****
 ![image](https://user-images.githubusercontent.com/31169771/188869884-f417b532-7231-4ad5-99ef-448798200487.png)
-You can also use hotglue if you do not have suitable screws
+
 
 
 
