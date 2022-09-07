@@ -1,8 +1,8 @@
-This Tutorial uses the [original PCB from Blueforcer](https://blueforcer.de/produkt/smartpusher-set/)
+This Tutorial uses the [original PCB from Blueforcer](https://blueforcer.de/produkt/smartpusher-set/).
 
-if you want to build it your own way you can use the [schematic](https://github.com/Blueforcer/SmartPusher/files/9505740/SmartPusher_schematic.pdf)
+if you want to build it your own way you can use the [schematic](https://github.com/Blueforcer/SmartPusher/files/9505740/SmartPusher_schematic.pdf).
 
-[Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite Color
+[Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite color.
 
 
 ### Cable-lengths
