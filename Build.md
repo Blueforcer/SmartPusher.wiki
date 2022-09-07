@@ -1,10 +1,9 @@
 This Tutorial uses the [original PCB from Blueforcer](https://blueforcer.de/produkt/smartpusher-set/)
 
-if you want to build it your own way you can use the shematic
-[SmartPusher_schematic.pdf](https://github.com/Blueforcer/SmartPusher/files/9505740/SmartPusher_schematic.pdf)
+if you want to build it your own way you can use the [schematic](https://github.com/Blueforcer/SmartPusher/files/9505740/SmartPusher_schematic.pdf)
 
-Print the case in your favorite Color
-https://www.printables.com/model/258040-smartpusher
+[Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite Color
+
 
 ### Cable-lengths
 * OLED      -   8cm
