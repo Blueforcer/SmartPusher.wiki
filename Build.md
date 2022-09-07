@@ -21,19 +21,22 @@ https://www.printables.com/model/258040-smartpusher
 
 **OLED**:  
 
-|OLED|color|pcb|
+|OLED|COLOR|PCB|
 |---|---|---|
 |SCL|black|SCL|
 |SDA|red|SDA|
 |VCC|white|VCC|
 |GND|yellow|GND|
  
+**BUTTONS**:  
 
-**Buttons**:  
-COM - yellow  
-NO  - white  
-V+  - red  
-GND - black  
+|BUTTON|COLOR|PCB|
+|---|---|---|
+|COM|yellow|B|
+|NO|white|B|
+|V+|red|L+|
+|GND|black|L-|
+ 
 
 ### You need to start with the OLED display
 ![3](https://user-images.githubusercontent.com/31169771/188869344-5c33becd-4fac-479e-8f13-8fe41be35aed.jpeg)
