@@ -4,6 +4,9 @@ if you want to build it your own way you can use the [schematic](https://github.
 
 [Download and print](https://www.printables.com/model/258040-smartpusher) the case in your favorite color.
 
+**The smartpusher PCB only operate with 5V USB. Even if it is a USB-C socket, it is still a 5V USB 2 connection without protection mechanisms!**
+
+
 ### Required parts next to the SmartPusher PCB:  
 (Since the links are always change, please search for this items. You can also get them on Amazon, Ebay etc)  
 **Buttons:**  
