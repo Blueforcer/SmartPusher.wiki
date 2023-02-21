@@ -1,4 +1,4 @@
-This belongs to the current beta version of Smartpusher (currently v2.00)
+This belongs to the current beta version of Smartpusher (currently **v2.00**)
 
 All features from stable also belongs to this beta!
 
