@@ -19,10 +19,10 @@ add a array of pages (max 4) e.g.:
 }
 ```
 
-* **screen1** & **screen2** are the name of the pages, you can name it as you like
-* Each textelement needs at least the keys x and y wich defines the position of the text
-* The key **"s"** sets the textsize and is optional (accepted values are 10,16 and 24)
-* The next key represents your actual text. You can use any keyname as you like. The keyname must be unique per page and is necessary to change its value via MQTT. The given value is the standard text wich will be displayed after boot, until you replace it via MQTT.
+* **screen1** & **screen2** are the name of the pages, you can name it as you like.
+* Each textelement needs at least the keys **"x"** and **"y"** wich defines the position of the text.
+* The key **"s"** sets the textsize and is optional (accepted values are **10**,**16** or **24**).
+* The next key represents your actual text. You can use any keyname as you like. The keyname must be unique per page and is necessary to change its value via MQTT. The given value in the json is the standard text wich will be displayed until you replace it via MQTT.
 * You can add as many textelements per page as you like.
 
 * Save your file and restart Smartpusher, dont forget to enable custompages in the general menu.
