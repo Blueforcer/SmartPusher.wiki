@@ -18,3 +18,8 @@ add a array of pages e.g.:
   ]  
 }
 ```
+
+* screen1 & screen2 are the name of the pages, you can name it as you like
+* each textelement needs at least the keys x and y wich defines the position of the text
+* the key "s" sets the textsize and is optional (accepted values are 10,16 and 24)
+* the next key ist your actual text, you can use any keyname as you like. The keyname must be unique per page and is necessary to change its value via MQTT
