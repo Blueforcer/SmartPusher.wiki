@@ -25,7 +25,7 @@ add a array of pages (max 4) e.g.:
 * The next key represents your actual text. You can use any keyname as you like. The keyname must be unique per page and is necessary to change its value via MQTT. The given value in the json is the standard text wich will be displayed until you replace it via MQTT.
 * You can add as many textelements per page as you like.
 
-* Save your file and restart Smartpusher, dont forget to enable custompages in the general menu.
+* Save your file and restart Smartpusher, dont forget to enable **Use customized pages** in the general menu.
 
 * If you want to change a value via MQTT you just need to send your text to the following topic structure:
   `[PREFIX]/custompage/[PAGENAME]/[VARIABLENAME]`
