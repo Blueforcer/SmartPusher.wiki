@@ -9,14 +9,12 @@ add a array of pages e.g.:
 ```json
 {  
   "screen1": [  
-    { "x": 10, "y": 10, "vt": "value1" },  
-    { "x": 20, "y": 30, "vt": "value2" },  
-    { "x": 50, "y": 50, "vt": "value3" }  
+    { "x": 10, "y": 10, "s":16, "header": "TestValue 1" },  
+    { "x": 10, "y": 30, "s":16, "value": "500" }
   ],  
  "screen2": [  
-    { "x": 10, "y": 10, "vt": "value1" },  
-    { "x": 20, "y": 30, "vt": "value2" },  
-    { "x": 50, "y": 50, "vt": "value3" }  
+    { "x": 10, "y": 10, "s":16, "header": "TestValue 2" },  
+    { "x": 10, "y": 30, "s":16, "value": "600" }
   ]  
 }
 ```
