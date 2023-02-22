@@ -2,6 +2,8 @@ This belongs to the current beta version of Smartpusher (currently **v2.00**)
 
 All features from stable also belongs to this beta!
 
+Password for "Smartpusher" AP: **12345678**  
+  
 **Please note:**  
 every change to the settings via webinterface needs to be saved with "Save configuration" followed by "Restart ESP"
 
