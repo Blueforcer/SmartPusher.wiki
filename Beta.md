@@ -1,5 +1,7 @@
 This belongs to the current beta version of Smartpusher (currently **v2.00**)
 
+**During beta you need to delete the config.json before an beta update!**  
+  
 All features from stable also belongs to this beta!
 
 Password for "Smartpusher" AP: **12345678**  
@@ -36,5 +38,7 @@ add a array of pages (max 4) e.g.:
   `[PREFIX]/custompage/[PAGENAME]/[VARIABLENAME]`
 e.g.
 `Smartpusher/custompage/screen1/value`
+
+
 
 
