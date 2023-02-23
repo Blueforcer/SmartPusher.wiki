@@ -40,17 +40,17 @@ e.g.
 `Smartpusher/custompage/screen1/value`
 
 
-## New MQTT commands
+## New MQTT commands  
 ### Switching to page
-**Topic**
-  `[PREFIX]/page/` 
-**Payload**
-Name of the page ("time", "weather" or the name of your custompage
-### Enable/Disable scrolling
-**Topic**
-  `[PREFIX]/scrolling/`
-**Payload**
-"true"/"false"
+**Topic**  
+  `[PREFIX]/page/`   
+**Payload**  
+Name of the page ("time", "weather" or the name of your custompage  )
+### Enable/Disable scrolling  
+**Topic**  
+  `[PREFIX]/scrolling/`  
+**Payload**  
+"true"/"false"  
 
 
 
