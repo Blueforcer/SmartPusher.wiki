@@ -42,9 +42,15 @@ e.g.
 
 ## New MQTT commands
 ### Switching to page
-  `[PREFIX]/page/` -> Name of the page ("time", "weather" or the name of your custompage
+**Topic**
+  `[PREFIX]/page/` 
+**Payload**
+Name of the page ("time", "weather" or the name of your custompage
 ### Enable/Disable scrolling
-  `[PREFIX]/scrolling/` -> "true"/"false"
+**Topic**
+  `[PREFIX]/scrolling/`
+**Payload**
+"true"/"false"
 
 
 
