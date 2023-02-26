@@ -16,12 +16,12 @@ add a array of pages (max 4) e.g.:
 ```json
 {  
   "screen1": [  
-    { "x": 10, "y": 10, "s":16, "header": "TestValue 1" },  
-    { "x": 10, "y": 30, "s":16, "value": "500" }
+    {"t":"text", "x": 10, "y": 10, "s":16, "header": "TestValue 1" },  
+    {"t":"text", "x": 10, "y": 30, "s":16, "wattage": "500" }
   ],  
  "screen2": [  
-    { "x": 10, "y": 10, "s":16, "header": "TestValue 2" },  
-    { "x": 10, "y": 30, "s":16, "value": "600" }
+    { "t":"image","x": 10, "y": 10, "i":"test"},  
+    { "t": "bar", "x": 10, "y": 30, "v":50 }
   ]  
 }
 ```
