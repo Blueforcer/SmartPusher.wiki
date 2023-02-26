@@ -27,8 +27,9 @@ add a array of pages (max 4) e.g.:
 ```
 
 * **screen1** & **screen2** are the name of the pages, you can name it as you like.
-* The key "t" defines the type of the element ("text", "image", "bar" is possible here")
-
+  
+* The key **"t"** defines the type of the element. **"text", "image", "bar"** is possible here:
+  
 ### text 
 * Each text-element needs at least the keys **"x"** and **"y"** wich defines the position of the text.
 * The key **"s"** sets the textsize and is optional (accepted values are **10**,**16** or **24**).
