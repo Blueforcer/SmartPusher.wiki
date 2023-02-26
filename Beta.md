@@ -37,12 +37,13 @@ add a array of pages (max 4) e.g.:
 * Each image-element need the keys **"x"**, **"y"**, and **"i"**  wich defines the name of your image.  
 ### bar 
 * Each bar-element need the keys **"x"**, **"y"**, **"w"**, **"h"**, and **"v"**  wich defines the progress of the bar (0-100).  
-    
   
   
-* Save your file and restart Smartpusher, dont forget to enable **Use customized pages** in the general menu.
+  
+  
+Save your file and restart Smartpusher, dont forget to enable **Use customized pages** in the general menu.
 
-* If you want to change a value via MQTT you just need to send your text to the following topic structure:
+If you want to change a value via MQTT you just need to send your text to the following topic structure:
   `[PREFIX]/custompage/[PAGENAME]/[VARIABLENAME]`
 e.g.
 `Smartpusher/custompage/screen1/value`
