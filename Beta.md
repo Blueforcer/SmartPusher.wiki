@@ -27,10 +27,16 @@ add a array of pages (max 4) e.g.:
 ```
 
 * **screen1** & **screen2** are the name of the pages, you can name it as you like.
-* Each textelement needs at least the keys **"x"** and **"y"** wich defines the position of the text.
+* The key "t" defines the type of the element ("text", "image", "bar" is possible here")
+
+**text**
+* Each text-element needs at least the keys **"x"** and **"y"** wich defines the position of the text.
 * The key **"s"** sets the textsize and is optional (accepted values are **10**,**16** or **24**).
 * The next key represents your actual text. You can use any keyname as you like. The keyname must be unique per page and is necessary to change its value via MQTT. The given value in the json is the standard text wich will be displayed until you replace it via MQTT.
-* You can add as many textelements per page as you like.
+**image**
+* Each image-element need the keys **"x"**, **"y"**, and **"i"**  wich defines the name of your image.
+**bar**
+* Each bar-element need the keys **"x"**, **"y"**, **"w"**, **"h"**, and **"v"**  wich defines the progress of the bar (0-100).
 
 * Save your file and restart Smartpusher, dont forget to enable **Use customized pages** in the general menu.
 
